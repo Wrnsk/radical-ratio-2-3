@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dossier, cite the repository and the commit/tag."
+title: "Radical ratio 2-3: experiments and conditional results"
+abstract: "Research notes on the uniform radical-ratio problem for 2^a+3^b: linear failure via Evertse, abc-conditional consequences, CRT obstruction, squarefree-values context, and computational records."
+authors:
+  - name: "The radical-ratio-2-3 authors"
+version: "0.1.0"
+date-released: "2026-12-05"
+license: "MIT"
+repository-code: "https://github.com/Wrnsk/four-term-abc-weak-pair"
+keywords:
+  - abc conjecture
+  - radical
+  - squarefree values
+  - S-unit equation
+  - exponential Diophantine
