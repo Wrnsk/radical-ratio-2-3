@@ -50,7 +50,10 @@ forces `N` not to be too squarefree.
   `p^m | H` cannot reach that threshold.
 - `notes/05_squarefree_values.md` — squarefree-values primer and the
   missing theorem.
-- `notes/06_records.md` — computational records and caveats.
+- `notes/06_records.md` — anti-squarefree formulation, attempted
+  disproof.
+- `notes/09_growth_heuristic.md` — valid-rectangle heuristic,
+  `Q_max≈(20–50)logN`, and experiment E1.
 - `computations/verify_record_300_180.py` — exact verification of the
   Q record (deterministic 12-base Miller–Rabin, no external deps).
 - `computations/` — other scripts (some share a sibling module),
