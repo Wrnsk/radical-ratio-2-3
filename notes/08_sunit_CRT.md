@@ -58,7 +58,7 @@ rad(2^a+3^b)  large  (close to N)
 along the CRT sequence `a = u·ord_{p^m}(2)`, `b = v·ord_{p^m}(3)`.
 Equivalently, one needs a **squarefree-values lower bound** for
 `2^a+3^b` on this exponential-congruence sequence.  No such theorem is
-known; this is the same uniform radical-ratio wall as note 40, not a
+known; this is the same uniform radical-ratio wall as parent note 40, not a
 standard `S`-unit statement.
 
 ## 4. Conclusion

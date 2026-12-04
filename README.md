@@ -53,8 +53,10 @@ forces `N` not to be too squarefree.
 - `notes/06_records.md` — computational records and caveats.
 - `computations/verify_record_300_180.py` — exact verification of the
   Q record (deterministic 12-base Miller–Rabin, no external deps).
-- `computations/` — other scripts (some share a sibling module).
-- `data/` — saved outputs, including `record_300_180.txt`.
+- `computations/` — other scripts (some share a sibling module),
+  including `search_5u13v.py`.
+- `data/` — saved outputs, including `record_300_180.txt` and
+  `scan_5u13v.txt`.
 
 ## Status (honest)
 

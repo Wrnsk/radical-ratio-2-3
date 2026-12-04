@@ -34,6 +34,8 @@ Output: `data/record_300_180.txt`.
 
 ## Other scripts
 
+`computations/search_5u13v.py` — scan `H=5^u*13^v` for
+representations; output `scan_5u13v.txt` (only `(1,5,18,13)`).
 `computations/search_Q_smooth_filter.py` — targeted smooth-H scan
 (imports `search_H1_2_exponent`).
 `computations/search_H1_2_exponent.py` — Q/K scan for (2^a,3^b).
