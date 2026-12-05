@@ -22,6 +22,13 @@ of `N` and `H`.
   certification;
 - or a public factorization database for the specific candidates.
 
+**Update (primefac test).** `primefac 2.0.12` and `gmpy2` were installed.
+The test candidate `H=2^302+3^181-2` still did not factor within
+another 10 minutes with `primefac`.  Pure-Python ECM is not enough for
+arbitrary 91-digit candidates; GMP-ECM/CADO or a factorization database
+is required.  Installing packages does not remove the factorization
+bottleneck.
+
 Without that, a `Q` value computed from partial factorization is only a
 lower bound and is usually negligible, not a record.
 
