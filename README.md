@@ -24,6 +24,15 @@ degenerate `S`-unit family.  The unrestricted statement is recorded in
 This is an **experimental research dossier**, not a peer-reviewed paper
 and not a proof of the abc conjecture.
 
+## Research stance
+
+This dossier does **not** aim to prove or disprove URC_valid.  It maps
+what is known, what is conditional, what is computable, and where the
+barriers are.  The heuristic that URC_valid is likely false is recorded
+as a heuristic, not as a goal; a finite `Q` record cannot refute an
+existential constant, and an unbounded-`Q` disproof runs into the same
+squarefree-values wall as a proof.
+
 ## Why this problem
 
 URC_valid is the H1_2 instance for the test family
