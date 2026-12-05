@@ -13,6 +13,7 @@ Dossier notes:
 | 07 | bounded `rad(H)` impossible for `a≥2` |
 | 08 | S-unit CRT construction (negative) |
 | 09 | valid-rectangle growth heuristic, experiment E1 |
+| 10 | E1 status: blocked by factorization (needs ECM/ECPP) |
 
 References in the text to **parent note 02, 40, 42–48** refer to the
 parent project `four-term-abc-weak-pair`.  Mapping:

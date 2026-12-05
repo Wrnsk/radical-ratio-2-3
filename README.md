@@ -54,6 +54,8 @@ forces `N` not to be too squarefree.
   disproof.
 - `notes/09_growth_heuristic.md` — valid-rectangle heuristic,
   `Q_max≈(20–50)logN`, and experiment E1.
+- `notes/10_E1_status.md` — E1 is blocked by factorization (needs
+  ECM/ECPP).
 - `computations/verify_record_300_180.py` — exact verification of the
   Q record (deterministic 12-base Miller–Rabin, no external deps).
 - `computations/` — other scripts (some share a sibling module),
